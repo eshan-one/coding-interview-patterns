@@ -1,55 +1,38 @@
-# 🧩 Coding Interview Patterns
+# Coding Interview Patterns
 
-Pattern-based solutions to coding interview problems, with **visual README walkthroughs** and clean **Python** code.
-Problems come from ByteByteGo's *Coding Interview Patterns*, plus LeetCode, NeetCode and Structy.
+My solutions to coding interview problems, grouped by pattern. Most problems come from ByteByteGo's *Coding Interview Patterns*.
 
-> Learn the **pattern**, not 500 separate problems.
+Each problem has a README that explains the idea, shows a flowchart and a dry run, and lists time and space complexity. The solution is in Python next to it.
 
-## 📂 Structure
+## Structure
 
 ```
 Pattern/
 └── Problem-Name/
-    ├── README.md        # problem, key insight, flowchart, dry run, complexity
-    └── solution.py      # clean, tested Python solution
+    ├── README.md
+    └── problem_name.py
 ```
 
-Earlier problems may be a single file instead of a folder.
+Some older problems are a single file instead of a folder.
 
-## 🗂️ Patterns Covered
+## Problems
 
 | Pattern | Problems |
 | --- | --- |
 | Two Pointers | Pair Sum (Sorted) |
 | Hash Maps and Sets | Verify Sudoku Board |
-| Binary Search | Cutting Wood · Find Target in Rotated Array · First and Last Occurrences |
+| Binary Search | Cutting Wood, Find Target in Rotated Array, First and Last Occurrences |
 | Trees | [Invert Binary Tree](./Trees/Invert-Binary-Tree) |
 
-More patterns coming: Linked Lists, Stacks, Heaps, Graphs, Backtracking, Dynamic Programming.
-
-## 📖 How each problem is written
-
-1. **Problem statement** with an example
-2. **Key insight**: the one idea that unlocks it
-3. **Flowchart** of the approach (Mermaid, renders on GitHub)
-4. **Code** with comments
-5. **Dry run** on a sample input
-6. **Complexity** and **edge cases**
-
-## ▶️ Run a solution
+## Running a solution
 
 ```bash
 cd Trees/Invert-Binary-Tree
-python invert_binary_tree.py   # runs the built-in tests
+python invert_binary_tree.py
 ```
 
-## 🎯 Goal
+The file runs its own tests and prints `All tests passed`.
 
-Build interview-ready problem-solving skills by recognising patterns and explaining the "why" clearly.
+## Notes
 
-## 🤝 Contributing
-
-Spotted a bug or a clearer explanation? Open an issue or a PR.
-
----
-⭐ If this helps your prep, consider starring the repo.
+I add one problem at a time and will keep adding patterns (linked lists, stacks, heaps, graphs, backtracking, dynamic programming). If you spot a mistake or a clearer way to explain something, open an issue or a PR.
