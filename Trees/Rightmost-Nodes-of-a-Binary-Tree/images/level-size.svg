@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="356" viewBox="0 0 820 356" role="img" aria-label="Why level_size is saved before popping a level">
+<title>Why level_size is saved before popping a level</title>
+<rect x="0.5" y="0.5" width="819" height="355" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">Step</text>
+<text x="250" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#6D28D9" text-anchor="start">Still to pop</text>
+<text x="366" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">Next level</text>
+<text x="576" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">What happens</text>
+<rect x="14" y="58" width="792" height="72" fill="#F8FAFC"/>
+<text x="36" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#1E293B" text-anchor="start">Start of level 1</text>
+<rect x="250" y="74" width="40" height="34" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.5"/><text x="270.0" y="96.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<rect x="298" y="74" width="40" height="34" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.5"/><text x="318.0" y="96.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">3</text>
+<line x1="352" y1="66" x2="352" y2="118" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 5"/>
+<rect x="366" y="74" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="414" y="74" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="462" y="74" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="576" y="97" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#6D28D9" text-anchor="start">level_size = len(queue) = 2</text>
+<text x="36" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#1E293B" text-anchor="start">Pop 2   (i = 0)</text>
+<rect x="190" y="152" width="40" height="34" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.5"/><text x="210.0" y="174.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<rect x="250" y="152" width="40" height="34" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.5"/><text x="270.0" y="174.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">3</text>
+<rect x="298" y="152" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="352" y1="144" x2="352" y2="196" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 5"/>
+<rect x="366" y="152" width="40" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/><text x="386.0" y="174.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">4</text>
+<rect x="414" y="152" width="40" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/><text x="434.0" y="174.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<rect x="462" y="152" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="576" y="175" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start">append its children 4 and 5</text>
+<rect x="14" y="214" width="792" height="72" fill="#F8FAFC"/>
+<text x="36" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#1E293B" text-anchor="start">Pop 3   (i = 1)</text>
+<rect x="190" y="230" width="40" height="34" rx="7" fill="#7C3AED" stroke="#6D28D9" stroke-width="1.5"/><text x="210.0" y="252.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="250" y="230" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="298" y="230" width="40" height="34" rx="7" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="352" y1="222" x2="352" y2="274" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 5"/>
+<rect x="366" y="230" width="40" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/><text x="386.0" y="252.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">4</text>
+<rect x="414" y="230" width="40" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/><text x="434.0" y="252.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<rect x="462" y="230" width="40" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/><text x="482.0" y="252.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle">6</text>
+<text x="576" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start">last of the level: record 3, append 6</text>
+<text x="36" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E293B" text-anchor="start">Children get appended while the level is still being popped, so len(queue) keeps changing.</text>
+<text x="36" y="330" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E293B" text-anchor="start">Saving level_size first is what tells us where this level ends.</text>
+</svg>
