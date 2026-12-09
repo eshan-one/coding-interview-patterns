@@ -30,7 +30,7 @@ The README follows the same order every time, so a problem is quick to re-read b
 | Two Pointers | Pair Sum (Sorted) |
 | Hash Maps and Sets | Verify Sudoku Board |
 | Binary Search | [Cutting Wood](./Binary%20Search/Cutting-Wood), [Find Target in Rotated Array](./Binary%20Search/Find-Target-in-Rotated-Array), [First and Last Occurrences](./Binary%20Search/First-and-Last-Occurrences) |
-| Trees | [Invert Binary Tree](./Trees/Invert-Binary-Tree), [Rightmost Nodes of a Binary Tree](./Trees/Rightmost-Nodes-of-a-Binary-Tree) |
+| Trees | [Invert Binary Tree](./Trees/Invert-Binary-Tree), [Rightmost Nodes of a Binary Tree](./Trees/Rightmost-Nodes-of-a-Binary-Tree), [Widest Binary Tree Level](./Trees/Widest-Binary-Tree-Level) |
 
 Some older problems are a single file instead of a folder. I add one problem at a time.
 
