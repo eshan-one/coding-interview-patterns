@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Allowed range for every node of the example tree">
+<title>Allowed range for every node of the example tree</title>
+<rect x="0.5" y="0.5" width="799" height="479" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">The range each node has to stay inside</text>
+<line x1="400.0" y1="80" x2="230.0" y2="188" stroke="#94A3B8" stroke-width="2"/>
+<line x1="400.0" y1="80" x2="570.0" y2="188" stroke="#94A3B8" stroke-width="2"/>
+<line x1="230.0" y1="188" x2="145.0" y2="296" stroke="#94A3B8" stroke-width="2"/>
+<line x1="230.0" y1="188" x2="315.0" y2="296" stroke="#94A3B8" stroke-width="2"/>
+<line x1="570.0" y1="188" x2="485.0" y2="296" stroke="#94A3B8" stroke-width="2"/>
+<line x1="570.0" y1="188" x2="655.0" y2="296" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="400.0" cy="80" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="400.0" y="85.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<rect x="352.0" y="108.0" width="96" height="20" rx="10.0" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/><text x="400.0" y="121.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">(-∞, +∞)</text>
+<circle cx="230.0" cy="188" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="230.0" y="193.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<rect x="182.0" y="216.0" width="96" height="20" rx="10.0" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/><text x="230.0" y="229.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">(-∞, 5)</text>
+<circle cx="570.0" cy="188" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="570.0" y="193.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<rect x="522.0" y="216.0" width="96" height="20" rx="10.0" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/><text x="570.0" y="229.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">(5, +∞)</text>
+<circle cx="145.0" cy="296" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="145.0" y="301.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">1</text>
+<rect x="97.0" y="324.0" width="96" height="20" rx="10.0" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/><text x="145.0" y="337.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">(-∞, 2)</text>
+<circle cx="315.0" cy="296" r="20" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="315.0" y="301.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">6</text>
+<rect x="267.0" y="324.0" width="96" height="20" rx="10.0" fill="#FEE2E2" stroke="#F87171" stroke-width="1.3"/><text x="315.0" y="337.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#B91C1C" text-anchor="middle">(2, 5)</text>
+<text x="315.0" y="358" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#DC2626" text-anchor="middle">6 is not below 5</text>
+<circle cx="485.0" cy="296" r="20" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="485.0" y="301.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">7</text>
+<rect x="437.0" y="324.0" width="96" height="20" rx="10.0" fill="#FEE2E2" stroke="#F87171" stroke-width="1.3"/><text x="485.0" y="337.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#B91C1C" text-anchor="middle">(5, 7)</text>
+<text x="485.0" y="358" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#DC2626" text-anchor="middle">7 is not below 7</text>
+<circle cx="655.0" cy="296" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="655.0" y="301.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">9</text>
+<rect x="607.0" y="324.0" width="96" height="20" rx="10.0" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/><text x="655.0" y="337.96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">(7, +∞)</text>
+<rect x="36" y="402" width="728" height="58" rx="10" fill="#EDE9FE" stroke="#A78BFA"/>
+<text x="56" y="427" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#6D28D9" text-anchor="start">Going left: the parent's value becomes the new upper limit.</text>
+<text x="56" y="449" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#6D28D9" text-anchor="start">Going right: the parent's value becomes the new lower limit.</text>
+</svg>

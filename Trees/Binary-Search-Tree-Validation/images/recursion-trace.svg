@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="794" viewBox="0 0 820 794" role="img" aria-label="Four steps of the recursive call stack while validating the example tree">
+<title>Four steps of the recursive call stack while validating the example tree</title>
+<rect x="0.5" y="0.5" width="819" height="793" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">Recursive call stack, step by step</text>
+<rect x="14" y="50" width="792" height="170" fill="#F8FAFC"/>
+<circle cx="46" cy="78" r="14" fill="#7C3AED"/><text x="46" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="72" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">Start at the root with no limits.</text>
+<text x="72" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">5 is inside (-∞, +∞),</text>
+<text x="72" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">so recurse into the left child.</text>
+<line x1="412.0" y1="82" x2="362.0" y2="138" stroke="#94A3B8" stroke-width="2"/>
+<line x1="412.0" y1="82" x2="462.0" y2="138" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="138" x2="337.0" y2="194" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="138" x2="387.0" y2="194" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="138" x2="437.0" y2="194" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="138" x2="487.0" y2="194" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="412.0" cy="82" r="15" fill="#7C3AED" stroke="#6D28D9" stroke-width="2"/><text x="412.0" y="86.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="362.0" cy="138" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="362.0" y="142.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<circle cx="462.0" cy="138" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="462.0" y="142.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="337.0" cy="194" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="337.0" y="198.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">1</text>
+<circle cx="387.0" cy="194" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="387.0" y="198.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">6</text>
+<circle cx="437.0" cy="194" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="437.0" y="198.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="487.0" cy="194" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="487.0" y="198.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">9</text>
+<text x="540" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">call stack</text>
+<text x="802" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">top first</text>
+<rect x="540" y="88" width="262" height="30" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="552" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#1E293B" text-anchor="start">is_within_bounds(5, -∞, +∞)</text>
+<circle cx="46" cy="254" r="14" fill="#7C3AED"/><text x="46" y="259" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="72" y="259" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">2 must stay below 5. It does,</text>
+<text x="72" y="280" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">so go left again.</text>
+<line x1="412.0" y1="258" x2="362.0" y2="314" stroke="#94A3B8" stroke-width="2"/>
+<line x1="412.0" y1="258" x2="462.0" y2="314" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="314" x2="337.0" y2="370" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="314" x2="387.0" y2="370" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="314" x2="437.0" y2="370" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="314" x2="487.0" y2="370" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="412.0" cy="258" r="15" fill="#EDE9FE" stroke="#A78BFA" stroke-width="2"/><text x="412.0" y="262.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<circle cx="362.0" cy="314" r="15" fill="#7C3AED" stroke="#6D28D9" stroke-width="2"/><text x="362.0" y="318.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="462.0" cy="314" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="462.0" y="318.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="337.0" cy="370" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="337.0" y="374.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">1</text>
+<circle cx="387.0" cy="370" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="387.0" y="374.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">6</text>
+<circle cx="437.0" cy="370" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="437.0" y="374.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="487.0" cy="370" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="487.0" y="374.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">9</text>
+<text x="540" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">call stack</text>
+<text x="802" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">top first</text>
+<rect x="540" y="264" width="262" height="30" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="552" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#1E293B" text-anchor="start">is_within_bounds(2, -∞, 5)</text>
+<rect x="540" y="300" width="262" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/><text x="552" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#1E293B" text-anchor="start">is_within_bounds(5, -∞, +∞)</text>
+<rect x="14" y="402" width="792" height="170" fill="#F8FAFC"/>
+<circle cx="46" cy="430" r="14" fill="#7C3AED"/><text x="46" y="435" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="72" y="435" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">1 is below 2. Both children are</text>
+<text x="72" y="456" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">null, which count as valid, so</text>
+<text x="72" y="477" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">this call returns True and is popped.</text>
+<line x1="412.0" y1="434" x2="362.0" y2="490" stroke="#94A3B8" stroke-width="2"/>
+<line x1="412.0" y1="434" x2="462.0" y2="490" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="490" x2="337.0" y2="546" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="490" x2="387.0" y2="546" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="490" x2="437.0" y2="546" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="490" x2="487.0" y2="546" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="412.0" cy="434" r="15" fill="#EDE9FE" stroke="#A78BFA" stroke-width="2"/><text x="412.0" y="438.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<circle cx="362.0" cy="490" r="15" fill="#EDE9FE" stroke="#A78BFA" stroke-width="2"/><text x="362.0" y="494.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<circle cx="462.0" cy="490" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="462.0" y="494.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="337.0" cy="546" r="15" fill="#7C3AED" stroke="#6D28D9" stroke-width="2"/><text x="337.0" y="550.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="387.0" cy="546" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="387.0" y="550.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">6</text>
+<circle cx="437.0" cy="546" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="437.0" y="550.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="487.0" cy="546" r="15" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="487.0" y="550.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">9</text>
+<text x="540" y="428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">call stack</text>
+<text x="802" y="428" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">top first</text>
+<rect x="540" y="440" width="262" height="30" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="552" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#1E293B" text-anchor="start">is_within_bounds(1, -∞, 2)</text>
+<rect x="540" y="476" width="262" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/><text x="552" y="496" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#1E293B" text-anchor="start">is_within_bounds(2, -∞, 5)</text>
+<rect x="540" y="512" width="262" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/><text x="552" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#1E293B" text-anchor="start">is_within_bounds(5, -∞, +∞)</text>
+<circle cx="46" cy="606" r="14" fill="#7C3AED"/><text x="46" y="611" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="72" y="611" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">Back in the call for 2: the left</text>
+<text x="72" y="632" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">side returned True, so it moves to</text>
+<text x="72" y="653" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">the right child. 6 has to be inside</text>
+<text x="72" y="674" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">(2, 5), but 6 is not below 5.</text>
+<text x="72" y="695" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">This call returns False.</text>
+<line x1="412.0" y1="610" x2="362.0" y2="666" stroke="#94A3B8" stroke-width="2"/>
+<line x1="412.0" y1="610" x2="462.0" y2="666" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="362.0" y1="666" x2="337.0" y2="722" stroke="#94A3B8" stroke-width="2"/>
+<line x1="362.0" y1="666" x2="387.0" y2="722" stroke="#94A3B8" stroke-width="2"/>
+<line x1="462.0" y1="666" x2="437.0" y2="722" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="462.0" y1="666" x2="487.0" y2="722" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="412.0" cy="610" r="15" fill="#EDE9FE" stroke="#A78BFA" stroke-width="2"/><text x="412.0" y="614.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<circle cx="362.0" cy="666" r="15" fill="#EDE9FE" stroke="#A78BFA" stroke-width="2"/><text x="362.0" y="670.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<circle cx="462.0" cy="666" r="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="462.0" y="670.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="middle">7</text>
+<circle cx="337.0" cy="722" r="15" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="337.0" y="726.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="middle">1</text>
+<circle cx="387.0" cy="722" r="15" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="387.0" y="726.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">6</text>
+<circle cx="437.0" cy="722" r="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="437.0" y="726.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="middle">7</text>
+<circle cx="487.0" cy="722" r="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="487.0" y="726.42" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="middle">9</text>
+<text x="540" y="604" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">call stack</text>
+<text x="802" y="604" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">top first</text>
+<rect x="540" y="616" width="262" height="30" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="552" y="636" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#1E293B" text-anchor="start">is_within_bounds(6, 2, 5)</text>
+<rect x="540" y="652" width="262" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/><text x="552" y="672" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#1E293B" text-anchor="start">is_within_bounds(2, -∞, 5)</text>
+<rect x="540" y="688" width="262" height="30" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/><text x="552" y="708" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#1E293B" text-anchor="start">is_within_bounds(5, -∞, +∞)</text>
+<text x="36" y="780" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Nodes 7, 7 and 9 are never visited. The False from 6 ends the search.</text>
+</svg>
