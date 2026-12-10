@@ -285,7 +285,7 @@ The solution includes **10 comprehensive test cases**:
 | 1      | Example from problem  | heights=[2,6,3,8], k=7     | 3               |
 | 2      | Single tree           | heights=[10], k=5          | 5               |
 | 3      | All same height       | heights=[5,5,5,5], k=6     | 3               |
-| 4      | Large trees           | heights=[100,50,80], k=50  | 60              |
+| 4      | Large trees           | heights=[100,50,80], k=50  | 65              |
 | 5      | Many small trees      | heights=[1,1,1,1,1], k=2   | 0               |
 | 6      | Two tall trees        | heights=[5,15], k=10       | 5               |
 | 7      | Exactly at one height | heights=[10,20,30], k=30   | 10              |
