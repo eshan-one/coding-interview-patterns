@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="How True and False values move up from the leaves to the root">
+<title>How True and False values move up from the leaves to the root</title>
+<rect x="0.5" y="0.5" width="799" height="479" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">Return values travel up</text>
+<line x1="400.0" y1="86" x2="230.0" y2="196" stroke="#94A3B8" stroke-width="2"/>
+<line x1="400.0" y1="86" x2="570.0" y2="196" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="230.0" y1="196" x2="145.0" y2="306" stroke="#94A3B8" stroke-width="2"/>
+<line x1="230.0" y1="196" x2="315.0" y2="306" stroke="#94A3B8" stroke-width="2"/>
+<line x1="570.0" y1="196" x2="485.0" y2="306" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="570.0" y1="196" x2="655.0" y2="306" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="400.0" cy="86" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="400.0" y="91.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<circle cx="230.0" cy="196" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="230.0" y="201.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<circle cx="570.0" cy="196" r="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="570.0" y="201.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" text-anchor="middle">7</text>
+<circle cx="145.0" cy="306" r="20" fill="#DCFCE7" stroke="#4ADE80" stroke-width="2"/><text x="145.0" y="311.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">1</text>
+<circle cx="315.0" cy="306" r="20" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="315.0" y="311.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">6</text>
+<circle cx="485.0" cy="306" r="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="485.0" y="311.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" text-anchor="middle">7</text>
+<circle cx="655.0" cy="306" r="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3"/><text x="655.0" y="311.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94A3B8" text-anchor="middle">9</text>
+<rect x="113.0" y="335.0" width="64" height="22" rx="11.0" fill="#DCFCE7" stroke="#4ADE80" stroke-width="1.3"/><text x="145.0" y="350.32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#16A34A" text-anchor="middle">True</text>
+<rect x="283.0" y="335.0" width="64" height="22" rx="11.0" fill="#FEE2E2" stroke="#F87171" stroke-width="1.3"/><text x="315.0" y="350.32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">False</text>
+<rect x="136.0" y="177.0" width="64" height="22" rx="11.0" fill="#FEE2E2" stroke="#F87171" stroke-width="1.3"/><text x="168.0" y="192.32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">False</text>
+<rect x="446.0" y="71.0" width="64" height="22" rx="11.0" fill="#FEE2E2" stroke="#F87171" stroke-width="1.3"/><text x="478.0" y="86.32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">False</text>
+<text x="145.0" y="380" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">both children null</text>
+<text x="315.0" y="380" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#B91C1C" text-anchor="middle">6 is not below 5</text>
+<text x="576.0" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8" text-anchor="middle">never visited</text>
+<text x="485.0" y="346" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#94A3B8" text-anchor="middle">skipped</text>
+<text x="655.0" y="346" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#94A3B8" text-anchor="middle">skipped</text>
+<rect x="36" y="408" width="728" height="58" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="56" y="433" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E293B" text-anchor="start">Node 2 passed its own check, but its right child failed, so 2 returns False.</text>
+<text x="56" y="455" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#1E293B" text-anchor="start">Node 5 sees False from its left side and returns False without looking right.</text>
+</svg>

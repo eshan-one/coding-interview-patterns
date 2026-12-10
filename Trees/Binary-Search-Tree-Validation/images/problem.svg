@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="Example tree that is not a valid binary search tree">
+<title>Example tree that is not a valid binary search tree</title>
+<rect x="0.5" y="0.5" width="799" height="339" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="36" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748B" text-anchor="start">The example tree</text>
+<line x1="245.0" y1="82" x2="137.5" y2="178" stroke="#94A3B8" stroke-width="2"/>
+<line x1="245.0" y1="82" x2="352.5" y2="178" stroke="#94A3B8" stroke-width="2"/>
+<line x1="137.5" y1="178" x2="83.75" y2="274" stroke="#94A3B8" stroke-width="2"/>
+<line x1="137.5" y1="178" x2="191.25" y2="274" stroke="#94A3B8" stroke-width="2"/>
+<line x1="352.5" y1="178" x2="298.75" y2="274" stroke="#94A3B8" stroke-width="2"/>
+<line x1="352.5" y1="178" x2="406.25" y2="274" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="245.0" cy="82" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="245.0" y="87.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">5</text>
+<circle cx="137.5" cy="178" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="137.5" y="183.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">2</text>
+<circle cx="352.5" cy="178" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="352.5" y="183.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">7</text>
+<circle cx="83.75" cy="274" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="83.75" y="279.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">1</text>
+<circle cx="191.25" cy="274" r="20" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="191.25" y="279.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">6</text>
+<circle cx="298.75" cy="274" r="20" fill="#DC2626" stroke="#B91C1C" stroke-width="2"/><text x="298.75" y="279.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">7</text>
+<circle cx="406.25" cy="274" r="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/><text x="406.25" y="279.44" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1E293B" text-anchor="middle">9</text>
+<rect x="500" y="52" width="270" height="214" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="520" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#DC2626" text-anchor="start">Output: False</text>
+<circle cx="526" cy="120" r="6" fill="#DC2626"/>
+<text x="542" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">6 is in the left subtree of 5,</text>
+<text x="542" y="144" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">but 6 is bigger than 5.</text>
+<circle cx="526" cy="182" r="6" fill="#DC2626"/>
+<text x="542" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">The lower 7 is in the left subtree</text>
+<text x="542" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1E293B" text-anchor="start">of 7, but it is equal, not smaller.</text>
+<text x="520" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">Equal values are not allowed.</text>
+<text x="36" y="316" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Look at 6 next to its parent 2: fine. The mistake only shows against 5, a higher ancestor.</text>
+</svg>

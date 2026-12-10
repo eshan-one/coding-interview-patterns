@@ -9,7 +9,7 @@ Each problem has its own folder with a `README.md` (problem, idea, diagrams, dry
 | Two Pointers | Pair Sum (Sorted) |
 | Hash Maps and Sets | Verify Sudoku Board |
 | Binary Search | [Cutting Wood](./Binary%20Search/Cutting-Wood), [Find Target in Rotated Array](./Binary%20Search/Find-Target-in-Rotated-Array), [First and Last Occurrences](./Binary%20Search/First-and-Last-Occurrences) |
-| Trees | [Invert Binary Tree](./Trees/Invert-Binary-Tree), [Rightmost Nodes of a Binary Tree](./Trees/Rightmost-Nodes-of-a-Binary-Tree), [Widest Binary Tree Level](./Trees/Widest-Binary-Tree-Level) |
+| Trees | [Invert Binary Tree](./Trees/Invert-Binary-Tree), [Rightmost Nodes of a Binary Tree](./Trees/Rightmost-Nodes-of-a-Binary-Tree), [Widest Binary Tree Level](./Trees/Widest-Binary-Tree-Level), [Binary Search Tree Validation](./Trees/Binary-Search-Tree-Validation) |
 
 ## Run a solution
 
