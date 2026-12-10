@@ -214,7 +214,7 @@ def test_woodcut():
     print("✓ Test Case 3 Passed: All same height")
     
     # Test Case 4: Large trees
-    assert woodcut([100, 50, 80], 50) == 60, "Test Case 4 Failed"
+    assert woodcut([100, 50, 80], 50) == 65, "Test Case 4 Failed"
     print("✓ Test Case 4 Passed: Large trees")
     
     # Test Case 5: Many small trees
