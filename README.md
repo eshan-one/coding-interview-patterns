@@ -4,7 +4,7 @@ My solutions to coding interview problems, grouped by pattern. Most problems com
 
 ## Problem
 
-There are hundreds of interview problems, and memorizing solutions one at a time doesn't carry over to the next problem. When I solve something I've "seen", I can usually write it. When the problem is new, I get stuck, because I remembered the answer and not the reason it works.
+There are hundreds of interview problems, and memorizing solutions one at a time doesn't carry over to the next problem. When I solve something I've "seen", I can usually write it. When the problem is new, I get stuck, because I remembered the answer and not the reason it works. The approach primarily is important.
 
 ## Why it matters
 
